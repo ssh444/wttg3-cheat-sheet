@@ -26,7 +26,6 @@ TangoDown
 TheHall
 ThePrey
 VoluVision
-compiled_keys.json
 BlushingBrides
 CrisisCalls
 Doughy
